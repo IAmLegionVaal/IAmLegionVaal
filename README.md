@@ -4,7 +4,7 @@
 
 ### L2 IT Support Engineer | Windows | Microsoft 365 | Active Directory | Networking
 
-IT support professional with 7+ years of technical support experience across endpoint support, infrastructure, networking and cybersecurity.
+IT support professional with 9+ years of technical support experience across endpoint support, infrastructure, networking and cybersecurity.
 
 I build practical troubleshooting scripts and infrastructure labs that help technicians diagnose issues faster, collect better evidence, apply guarded repairs and reduce repetitive manual work.
 
